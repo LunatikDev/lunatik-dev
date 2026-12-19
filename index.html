@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jerome &middot; developer</title>
+<meta name="description" content="Jerome, developer. Organisations and projects I work on.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%99%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to my work</a>
+<header>
+  <div class="photo" id="photo">
+    <span class="initials" aria-hidden="true">J</span>
+    <img src="photo.png" alt="Portrait of Jerome" width="144" height="144">
+  </div>
+  <div>
+    <h1>Jerome</h1>
+    <p class="role">Developer</p>
+    <p class="about">I&rsquo;m Jerome, a developer who likes building practical, self-hosted tools. Right now I&rsquo;m working on open source infrastructure for running AI-assisted dev teams, under Shikumi Labs.</p>
+  </div>
+</header>
+<main>
+  <section id="work">
+    <h2>Organisations</h2>
+    <div class="card">
+      <h3>Shikumi Labs</h3>
+      <p>An open source organisation building self-hosted infrastructure for running an AI-assisted dev team.</p>
+      <p class="links"><a href="https://shikumi.org">shikumi.org</a> <a href="https://github.com/shikumi-labs">github.com/shikumi-labs</a></p>
+    </div>
+  </section>
+  <section id="projects">
+    <h2>Projects at Shikumi Labs</h2>
+    <p class="note">Most projects are currently specifications with no released code yet.</p>
+    <ul class="grid">
+      <li class="card">
+        <h3>Tezuna</h3>
+        <p class="kind">Orchestrator</p>
+        <p>A self-hosted MCP server that lets an AI assistant act as lead developer of a pool of AI worker agents.</p>
+        <p class="status">Planned &middot; specification only</p>
+      </li>
+      <li class="card">
+        <h3>Tenken</h3>
+        <p class="kind">Check runner</p>
+        <p>One command to run a repository's checks, in parallel, with one report. Planned as a single Go binary.</p>
+        <p class="status">Planned &middot; specification only</p>
+      </li>
+      <li class="card">
+        <h3>Tamate</h3>
+        <p class="kind">Secure drop</p>
+        <p>A self-hosted dropbox for developer secrets, encrypted in the browser so the server stores only ciphertext.</p>
+        <p class="status">Planned &middot; specification only</p>
+      </li>
+      <li class="card">
+        <h3>Sekkei</h3>
+        <p class="kind">Spec tooling</p>
+        <p>Checks OpenSpec specs before a worker starts and shows reviewers which requirements a change covers.</p>
+        <p class="status">Planned &middot; specification only</p>
+      </li>
+      <li class="card">
+        <h3>Kekkai</h3>
+        <p class="kind">Sandbox</p>
+        <p>Runs untrusted and AI-written code in a throwaway sandbox with strong defaults.</p>
+        <p class="status">Planned &middot; specification only</p>
+      </li>
+      <li class="card">
+        <h3>Hikae</h3>
+        <p class="kind">Backups</p>
+        <p>Backs up files, SQLite, Postgres and volumes to S3-compatible storage, with scheduled restore checks.</p>
+        <p class="status">Code in the repository &middot; check its README for status</p>
+      </li>
+      <li class="card">
+        <h3>Bunko</h3>
+        <p class="kind">Docs</p>
+        <p>A git-native wiki for humans and agents.</p>
+        <p class="status">Planned &middot; specification only</p>
+      </li>
+      <li class="card">
+        <h3>Kioku</h3>
+        <p class="kind">Memory</p>
+        <p>Shared long-term memory for AI agents, served over MCP.</p>
+        <p class="status">Planned &middot; specification only</p>
+      </li>
+      <li class="card">
+        <h3>Mekiki</h3>
+        <p class="kind">Review evals</p>
+        <p>Measures how good your AI reviewers and workers really are.</p>
+        <p class="status">Planned &middot; specification only</p>
+      </li>
+      <li class="card">
+        <h3>Shirube</h3>
+        <p class="kind">Tracker</p>
+        <p>An agent-native tracker: issues and specs in git.</p>
+        <p class="status">Planned &middot; specification only</p>
+      </li>
+      <li class="card">
+        <h3>Yagura</h3>
+        <p class="kind">Observability</p>
+        <p>Shows where the time and money of an AI dev team go, and what is stuck.</p>
+        <p class="status">Planned &middot; specification only</p>
+      </li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <p>lunatik.dev &middot; <a href="https://shikumi.org">Shikumi Labs</a></p>
+</footer>
+<script>
+(function(){var i=document.querySelector('#photo img');if(!i)return;
+function miss(){document.getElementById('photo').classList.add('missing')}
+i.addEventListener('error',miss);if(i.complete&&i.naturalWidth===0)miss();})();
+</script>
+</body>
+</html>
