@@ -1,5 +1,5 @@
 // POST /api/contact : checks Turnstile, then emails the message with Cloudflare Email Sending.
-// Pages project variables (encrypted): CF_ACCOUNT_ID, CF_EMAIL_TOKEN, TURNSTILE_SECRET
+// Worker secrets (Settings > Variables and Secrets): CF_ACCOUNT_ID, CF_EMAIL_TOKEN, TURNSTILE_SECRET
 const TO = 'jerome.couette@lunatik.dev';
 const FROM = 'contact@lunatik.dev';
 
