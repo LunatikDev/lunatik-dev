@@ -47,3 +47,4 @@ footer{padding-top:2rem;padding-bottom:3rem;color:var(--muted)}
 .panel input,.panel textarea{font:inherit;font-weight:400;width:100%;padding:.5rem .65rem;border:1px solid var(--line);border-radius:.5rem;background:var(--card);color:var(--fg)}
 .panel textarea{resize:vertical}
 .send{justify-self:start;padding:.5rem 1.2rem;background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
+.github{display:flex;align-items:center;gap:.4rem}
