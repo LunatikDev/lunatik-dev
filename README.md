@@ -33,3 +33,14 @@ Organisation and project descriptions are copied from shikumi.org. Update this p
 
 ## Languages
 The page is written in English. Each translated element holds its French text in a `data-fr` attribute, so update both when you change wording.
+
+## Contact form
+`contact.js` opens the side panel; `functions/api/contact.js` sends the message with Cloudflare Email Sending.
+
+1. Cloudflare, Email Sending: add `lunatik.dev` as a sending domain. Mail for lunatik.dev is on Microsoft 365, so do not accept any change to the root MX records.
+2. Verify `jerome.couette@lunatik.dev` as a destination address (click the link in the email).
+3. Turnstile: add a widget for `lunatik.dev` and `www.lunatik.dev`. Paste the site key into `SITE_KEY` in `contact.js`.
+4. Create an API token with "Email Sending: Edit".
+5. In the Pages project, add encrypted variables `CF_ACCOUNT_ID`, `CF_EMAIL_TOKEN`, `TURNSTILE_SECRET`, then redeploy.
+
+The function does not run with `python3 -m http.server`; use `npx wrangler pages dev .` with the variables in `.dev.vars`.

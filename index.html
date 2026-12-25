@@ -14,7 +14,10 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<button type="button" class="lang" id="lang" lang="fr" hidden>Français</button>
+<div class="tools">
+  <button type="button" class="tool" id="contact-open" aria-haspopup="dialog" hidden>Contact</button>
+  <button type="button" class="tool" id="lang" lang="fr" hidden>Français</button>
+</div>
 <a class="skip" href="#work" data-fr="Aller à mon travail">Skip to my work</a>
 <header>
   <div class="photo" id="photo">
@@ -122,6 +125,24 @@
 <footer>
   <p>lunatik.dev &middot; <a href="https://shikumi.org">Shikumi Labs</a></p>
 </footer>
+<dialog class="panel" id="contact" aria-labelledby="contact-title">
+  <div class="panel-body">
+    <button type="button" class="tool close" id="contact-close"><span data-fr="Fermer">Close</span></button>
+    <h2 id="contact-title" data-fr="Écrivez-moi">Contact me</h2>
+    <form id="contact-form">
+      <label><span data-fr="Nom">Name</span><input name="name" autocomplete="name" maxlength="100" required></label>
+      <label><span data-fr="Votre courriel">Your email</span><input type="email" name="email" autocomplete="email" maxlength="200" required></label>
+      <label><span data-fr="Message">Message</span><textarea name="message" rows="7" maxlength="5000" required></textarea></label>
+      <div id="captcha"></div>
+      <button type="submit" class="tool send" disabled><span data-fr="Envoyer">Send</span></button>
+    </form>
+    <div role="status">
+      <p data-status="sending" hidden data-fr="Envoi en cours…">Sending…</p>
+      <p data-status="sent" hidden data-fr="Merci, votre message a été envoyé.">Thanks, your message was sent.</p>
+      <p data-status="error" hidden data-fr="Le formulaire ne fonctionne pas en ce moment. Écrivez à &lt;a href=&quot;mailto:jerome.couette@lunatik.dev&quot;&gt;jerome.couette@lunatik.dev&lt;/a&gt;.">The form isn’t working right now. Email <a href="mailto:jerome.couette@lunatik.dev">jerome.couette@lunatik.dev</a>.</p>
+    </div>
+  </div>
+</dialog>
 <script>
 (function(){
 var b=document.getElementById('lang'),els=document.querySelectorAll('[data-fr]'),img=document.querySelector('#photo img'),meta=document.querySelector('meta[name=description]');
@@ -149,5 +170,6 @@ b.addEventListener('click',function(){l=l==='fr'?'en':'fr';set(l);try{localStora
 function miss(){document.getElementById('photo').classList.add('missing')}
 i.addEventListener('error',miss);if(i.complete&&i.naturalWidth===0)miss();})();
 </script>
+<script src="contact.js"></script>
 </body>
 </html>
