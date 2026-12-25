@@ -14,7 +14,7 @@
 <header>
   <div class="photo" id="photo">
     <span class="initials" aria-hidden="true">J</span>
-    <img src="photo.png" alt="Portrait of Jerome" width="144" height="144">
+    <img src="photo.png" alt="Portrait of Jerome" width="296" height="296">
   </div>
   <div>
     <h1>Jerome Couette</h1>
@@ -27,30 +27,31 @@
     <h2>Organisations</h2>
     <div class="card">
       <h3>Shikumi Labs</h3>
-      <p>An open source organisation building self-hosted infrastructure for running an AI-assisted dev team.</p>
+      <p><strong>Open source tools for making work flow.</strong></p>
+      <p>Shikumi Labs is an independent open source software lab exploring practical automation, thoughtful systems, and tools that help people spend less time on repetitive work.</p>
       <p class="links"><a href="https://shikumi.org">shikumi.org</a> <a href="https://github.com/shikumi-labs">github.com/shikumi-labs</a></p>
     </div>
   </section>
   <section id="projects">
     <h2>Projects at Shikumi Labs</h2>
-    <p class="note">Most projects are currently specifications with no released code yet.</p>
+    <p class="note">Much of our current work is self-hosted tooling for running an AI-assisted dev team. Most projects below are still specifications, with no released code yet.</p>
     <ul class="grid">
       <li class="card">
         <h3>Tezuna</h3>
         <p class="kind">Orchestrator</p>
-        <p>A self-hosted MCP server that lets an AI assistant act as lead developer of a pool of AI worker agents.</p>
+        <p>A self-hosted MCP server that lets an AI assistant act as lead developer of a pool of AI worker agents. Only the lead's approval completes a task.</p>
         <p class="status">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Tenken</h3>
         <p class="kind">Check runner</p>
-        <p>One command to run a repository's checks, in parallel, with one report. Planned as a single Go binary.</p>
+        <p>One command to run a repository's checks, in parallel, skipping what has not changed, with one report. Planned as a single Go binary.</p>
         <p class="status">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Tamate</h3>
         <p class="kind">Secure drop</p>
-        <p>A self-hosted dropbox for developer secrets, encrypted in the browser so the server stores only ciphertext.</p>
+        <p>A self-hosted dropbox for sensitive files and notes, encrypted in the browser so the server stores only ciphertext.</p>
         <p class="status">Planned &middot; specification only</p>
       </li>
       <li class="card">
@@ -62,43 +63,49 @@
       <li class="card">
         <h3>Kekkai</h3>
         <p class="kind">Sandbox</p>
-        <p>Runs untrusted and AI-written code in a throwaway sandbox with strong defaults.</p>
+        <p>Runs untrusted and AI-written code in a throwaway sandbox with strong defaults and a machine-readable result.</p>
         <p class="status">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Hikae</h3>
         <p class="kind">Backups</p>
-        <p>Backs up files, SQLite, Postgres and volumes to S3-compatible storage, with scheduled restore checks.</p>
-        <p class="status">Code in the repository &middot; check its README for status</p>
+        <p>Verified, encrypted backups for small self-hosted stacks, with scheduled restore tests.</p>
+        <p><a class="button" href="https://github.com/Shikumi-labs/sl-hikae">github.com/shikumi-labs/sl-hikae</a></p>
       </li>
       <li class="card">
         <h3>Bunko</h3>
         <p class="kind">Docs</p>
-        <p>A git-native wiki for humans and agents.</p>
+        <p>A git-native wiki for humans and agents. Agents propose changes, people decide.</p>
         <p class="status">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Kioku</h3>
         <p class="kind">Memory</p>
-        <p>Shared long-term memory for AI agents, served over MCP.</p>
+        <p>Shared long-term memory for AI agents, served over MCP as facts that can be corrected or forgotten.</p>
         <p class="status">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Mekiki</h3>
         <p class="kind">Review evals</p>
-        <p>Measures how good your AI reviewers and workers really are.</p>
+        <p>Measures how good your AI reviewers and workers really are, from the history of their reviews.</p>
         <p class="status">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Shirube</h3>
         <p class="kind">Tracker</p>
-        <p>An agent-native tracker: issues and specs in git.</p>
+        <p>An agent-native tracker: issues and specs in git, so "why does this code exist?" has an answer.</p>
         <p class="status">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Yagura</h3>
         <p class="kind">Observability</p>
         <p>Shows where the time and money of an AI dev team go, and what is stuck.</p>
+        <p class="status">Planned &middot; specification only</p>
+      </li>
+      <li class="card">
+        <h3>Katazuke</h3>
+        <p class="kind">Disk budgets</p>
+        <p>Per-tenant disk budgets and cleanup for self-hosted AI dev servers: scan, plan and enforce quotas on Docker cache, images and workspaces.</p>
         <p class="status">Planned &middot; specification only</p>
       </li>
     </ul>

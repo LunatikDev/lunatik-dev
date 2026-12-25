@@ -4,8 +4,9 @@
 body{margin:0;background:var(--bg);color:var(--fg);font:1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
 header,main,footer{max-width:56rem;margin:0 auto;padding:0 1.25rem}
 header{padding-top:4rem;padding-bottom:1rem;display:flex;gap:1.75rem;align-items:center;flex-wrap:wrap}
-.photo{position:relative;width:9rem;height:9rem;flex:none;border-radius:50%;overflow:hidden;border:2px solid var(--line);background:var(--card)}
-.photo .initials{position:absolute;inset:0;display:grid;place-items:center;font-size:3.5rem;font-weight:700;color:var(--accent)}
+.photo{position:relative;width:18.5rem;max-width:100%;aspect-ratio:1;flex:none;border-radius:50%;overflow:hidden;border:2px solid var(--line);background:var(--card)}
+header>div+div{flex:1 1 18rem}
+.photo .initials{position:absolute;inset:0;display:grid;place-items:center;font-size:7rem;font-weight:700;color:var(--accent)}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .photo.missing img{display:none}
 h1{font-size:2.4rem;margin:0;line-height:1.15}

@@ -29,4 +29,4 @@ lunatik.dev currently does not resolve (NXDOMAIN). The domain's DNS must be on C
 DNS and certificates can take a few minutes to an hour.
 
 ## Keeping it honest
-Project descriptions come from each `sl-*` README. All are marked planned except Hikae, which has code in its repository.
+Organisation and project descriptions are copied from shikumi.org. Update this page when that site changes.
