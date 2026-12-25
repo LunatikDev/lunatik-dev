@@ -30,3 +30,6 @@ DNS and certificates can take a few minutes to an hour.
 
 ## Keeping it honest
 Organisation and project descriptions are copied from shikumi.org. Update this page when that site changes.
+
+## Languages
+The page is written in English. Each translated element holds its French text in a `data-fr` attribute, so update both when you change wording.

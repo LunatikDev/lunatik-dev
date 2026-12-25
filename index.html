@@ -10,7 +10,8 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#work">Skip to my work</a>
+<button type="button" class="lang" id="lang" lang="fr" hidden>Français</button>
+<a class="skip" href="#work" data-fr="Aller à mon travail">Skip to my work</a>
 <header>
   <div class="photo" id="photo">
     <span class="initials" aria-hidden="true">J</span>
@@ -18,95 +19,96 @@
   </div>
   <div>
     <h1>Jerome Couette</h1>
-    <p class="role">Developer</p>
-    <p class="about">I&rsquo;m Jerome, a developer who likes building practical, self-hosted tools. Right now I&rsquo;m working on open source infrastructure for running AI-assisted dev teams, under Shikumi Labs.</p>
+    <p class="role" data-fr="Développeur">Developer</p>
+    <p class="location"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M8 14.5s-5-4.3-5-8a5 5 0 0 1 10 0c0 3.700-5 8-5 8Z"/><circle cx="8" cy="6.500" r="1.800" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span data-fr="Québec, Canada">Quebec, Canada</span></p>
+    <p class="about" data-fr="J’ai lancé Shikumi Labs pour créer des outils libres destinés aux équipes de développement assistées par l’IA : les agents font le gros du travail, les humains gardent le dernier mot, et tout peut tourner sur votre propre infrastructure.">I started Shikumi Labs to build open source tools for AI-assisted dev teams: agents do the legwork, people keep the final say, and everything can run on your own infrastructure.</p>
   </div>
 </header>
 <main>
   <section id="work">
-    <h2>Organisations</h2>
+    <h2 data-fr="Organisations">Organisations</h2>
     <div class="card">
       <h3>Shikumi Labs</h3>
-      <p><strong>Open source tools for making work flow.</strong></p>
-      <p>Shikumi Labs is an independent open source software lab exploring practical automation, thoughtful systems, and tools that help people spend less time on repetitive work.</p>
+      <p data-fr="&lt;strong&gt;Des outils libres pour que le travail coule de source.&lt;/strong&gt;"><strong>Open source tools for making work flow.</strong></p>
+      <p data-fr="Shikumi Labs est un laboratoire indépendant de logiciels libres qui explore l’automatisation pratique, les systèmes bien pensés et des outils qui réduisent le temps consacré aux tâches répétitives.">Shikumi Labs is an independent open source software lab exploring practical automation, thoughtful systems, and tools that help people spend less time on repetitive work.</p>
       <p class="links"><a href="https://shikumi.org">shikumi.org</a> <a href="https://github.com/shikumi-labs">github.com/shikumi-labs</a></p>
     </div>
   </section>
   <section id="projects">
-    <h2>Projects at Shikumi Labs</h2>
-    <p class="note">Much of our current work is self-hosted tooling for running an AI-assisted dev team. Most projects below are still specifications, with no released code yet.</p>
+    <h2 data-fr="Projets de Shikumi Labs">Projects at Shikumi Labs</h2>
+    <p class="note" data-fr="Une bonne partie de notre travail actuel porte sur des outils auto-hébergés pour faire fonctionner une équipe de développement assistée par l’IA. La plupart des projets ci-dessous sont encore au stade de la spécification, sans code publié.">Much of our current work is self-hosted tooling for running an AI-assisted dev team. Most projects below are still specifications, with no released code yet.</p>
     <ul class="grid">
       <li class="card">
         <h3>Tezuna</h3>
-        <p class="kind">Orchestrator</p>
-        <p>A self-hosted MCP server that lets an AI assistant act as lead developer of a pool of AI worker agents. Only the lead's approval completes a task.</p>
-        <p class="status">Planned &middot; specification only</p>
+        <p class="kind" data-fr="Orchestrateur">Orchestrator</p>
+        <p data-fr="Un serveur MCP auto-hébergé qui permet à un assistant IA d’agir comme développeur principal d’un groupe d’agents IA. Seule son approbation termine une tâche.">A self-hosted MCP server that lets an AI assistant act as lead developer of a pool of AI worker agents. Only the lead's approval completes a task.</p>
+        <p class="status" data-fr="Prévu &amp;middot; spécification seulement">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Tenken</h3>
-        <p class="kind">Check runner</p>
-        <p>One command to run a repository's checks, in parallel, skipping what has not changed, with one report. Planned as a single Go binary.</p>
-        <p class="status">Planned &middot; specification only</p>
+        <p class="kind" data-fr="Vérifications">Check runner</p>
+        <p data-fr="Une seule commande pour lancer les vérifications d’un dépôt, en parallèle, en sautant ce qui n’a pas changé, avec un seul rapport. Prévu sous forme d’un binaire Go.">One command to run a repository's checks, in parallel, skipping what has not changed, with one report. Planned as a single Go binary.</p>
+        <p class="status" data-fr="Prévu &amp;middot; spécification seulement">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Tamate</h3>
-        <p class="kind">Secure drop</p>
-        <p>A self-hosted dropbox for sensitive files and notes, encrypted in the browser so the server stores only ciphertext.</p>
-        <p class="status">Planned &middot; specification only</p>
+        <p class="kind" data-fr="Dépôt sécurisé">Secure drop</p>
+        <p data-fr="Une boîte de dépôt auto-hébergée pour les fichiers et notes sensibles, chiffrés dans le navigateur : le serveur ne conserve que du texte chiffré.">A self-hosted dropbox for sensitive files and notes, encrypted in the browser so the server stores only ciphertext.</p>
+        <p class="status" data-fr="Prévu &amp;middot; spécification seulement">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Sekkei</h3>
-        <p class="kind">Spec tooling</p>
-        <p>Checks OpenSpec specs before a worker starts and shows reviewers which requirements a change covers.</p>
-        <p class="status">Planned &middot; specification only</p>
+        <p class="kind" data-fr="Outils de spécification">Spec tooling</p>
+        <p data-fr="Vérifie les spécifications OpenSpec avant qu’un agent commence et montre aux réviseurs les exigences couvertes par un changement.">Checks OpenSpec specs before a worker starts and shows reviewers which requirements a change covers.</p>
+        <p class="status" data-fr="Prévu &amp;middot; spécification seulement">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Kekkai</h3>
-        <p class="kind">Sandbox</p>
-        <p>Runs untrusted and AI-written code in a throwaway sandbox with strong defaults and a machine-readable result.</p>
-        <p class="status">Planned &middot; specification only</p>
+        <p class="kind" data-fr="Bac à sable">Sandbox</p>
+        <p data-fr="Exécute du code non fiable ou écrit par l’IA dans un bac à sable jetable, avec des réglages stricts par défaut et un résultat lisible par machine.">Runs untrusted and AI-written code in a throwaway sandbox with strong defaults and a machine-readable result.</p>
+        <p class="status" data-fr="Prévu &amp;middot; spécification seulement">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Hikae</h3>
-        <p class="kind">Backups</p>
-        <p>Verified, encrypted backups for small self-hosted stacks, with scheduled restore tests.</p>
+        <p class="kind" data-fr="Sauvegardes">Backups</p>
+        <p data-fr="Des sauvegardes chiffrées et vérifiées pour les petites installations auto-hébergées, avec des tests de restauration planifiés.">Verified, encrypted backups for small self-hosted stacks, with scheduled restore tests.</p>
         <p><a class="button" href="https://github.com/Shikumi-labs/sl-hikae">github.com/shikumi-labs/sl-hikae</a></p>
       </li>
       <li class="card">
         <h3>Bunko</h3>
-        <p class="kind">Docs</p>
-        <p>A git-native wiki for humans and agents. Agents propose changes, people decide.</p>
-        <p class="status">Planned &middot; specification only</p>
+        <p class="kind" data-fr="Documentation">Docs</p>
+        <p data-fr="Un wiki basé sur git pour les humains et les agents. Les agents proposent des changements, les personnes décident.">A git-native wiki for humans and agents. Agents propose changes, people decide.</p>
+        <p class="status" data-fr="Prévu &amp;middot; spécification seulement">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Kioku</h3>
-        <p class="kind">Memory</p>
-        <p>Shared long-term memory for AI agents, served over MCP as facts that can be corrected or forgotten.</p>
-        <p class="status">Planned &middot; specification only</p>
+        <p class="kind" data-fr="Mémoire">Memory</p>
+        <p data-fr="Une mémoire à long terme partagée pour les agents IA, offerte par MCP sous forme de faits qu’on peut corriger ou oublier.">Shared long-term memory for AI agents, served over MCP as facts that can be corrected or forgotten.</p>
+        <p class="status" data-fr="Prévu &amp;middot; spécification seulement">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Mekiki</h3>
-        <p class="kind">Review evals</p>
-        <p>Measures how good your AI reviewers and workers really are, from the history of their reviews.</p>
-        <p class="status">Planned &middot; specification only</p>
+        <p class="kind" data-fr="Évaluation des revues">Review evals</p>
+        <p data-fr="Mesure la qualité réelle de vos réviseurs et agents IA, à partir de l’historique de leurs revues.">Measures how good your AI reviewers and workers really are, from the history of their reviews.</p>
+        <p class="status" data-fr="Prévu &amp;middot; spécification seulement">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Shirube</h3>
-        <p class="kind">Tracker</p>
-        <p>An agent-native tracker: issues and specs in git, so "why does this code exist?" has an answer.</p>
-        <p class="status">Planned &middot; specification only</p>
+        <p class="kind" data-fr="Suivi">Tracker</p>
+        <p data-fr="Un outil de suivi conçu pour les agents : billets et spécifications dans git, pour que « pourquoi ce code existe-t-il ? » ait une réponse.">An agent-native tracker: issues and specs in git, so "why does this code exist?" has an answer.</p>
+        <p class="status" data-fr="Prévu &amp;middot; spécification seulement">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Yagura</h3>
-        <p class="kind">Observability</p>
-        <p>Shows where the time and money of an AI dev team go, and what is stuck.</p>
-        <p class="status">Planned &middot; specification only</p>
+        <p class="kind" data-fr="Observabilité">Observability</p>
+        <p data-fr="Montre où vont le temps et l’argent d’une équipe de développement IA, et ce qui est bloqué.">Shows where the time and money of an AI dev team go, and what is stuck.</p>
+        <p class="status" data-fr="Prévu &amp;middot; spécification seulement">Planned &middot; specification only</p>
       </li>
       <li class="card">
         <h3>Katazuke</h3>
-        <p class="kind">Disk budgets</p>
-        <p>Per-tenant disk budgets and cleanup for self-hosted AI dev servers: scan, plan and enforce quotas on Docker cache, images and workspaces.</p>
-        <p class="status">Planned &middot; specification only</p>
+        <p class="kind" data-fr="Budgets de disque">Disk budgets</p>
+        <p data-fr="Des budgets de disque et du nettoyage par locataire pour les serveurs de développement IA auto-hébergés : analyser, planifier et imposer des quotas sur le cache Docker, les images et les espaces de travail.">Per-tenant disk budgets and cleanup for self-hosted AI dev servers: scan, plan and enforce quotas on Docker cache, images and workspaces.</p>
+        <p class="status" data-fr="Prévu &amp;middot; spécification seulement">Planned &middot; specification only</p>
       </li>
     </ul>
   </section>
@@ -114,6 +116,28 @@
 <footer>
   <p>lunatik.dev &middot; <a href="https://shikumi.org">Shikumi Labs</a></p>
 </footer>
+<script>
+(function(){
+var b=document.getElementById('lang'),els=document.querySelectorAll('[data-fr]'),img=document.querySelector('#photo img'),meta=document.querySelector('meta[name=description]');
+els.forEach(function(e){e.dataset.en=e.innerHTML});
+function set(l){
+var f=l==='fr';
+els.forEach(function(e){e.innerHTML=f?e.dataset.fr:e.dataset.en});
+document.documentElement.lang=l;
+document.title='Jerome Couette \u00b7 '+(f?'d\u00e9veloppeur':'developer');
+meta.content=f?'Jerome, d\u00e9veloppeur. Les organisations et les projets sur lesquels je travaille.':'Jerome, developer. Organisations and projects I work on.';
+img.alt=f?'Portrait de Jerome':'Portrait of Jerome';
+b.textContent=f?'English':'Fran\u00e7ais';
+b.lang=f?'en':'fr';
+}
+var l;
+try{l=localStorage.getItem('lang')}catch(e){}
+if(l!=='fr'&&l!=='en')l=(navigator.language||'').toLowerCase().indexOf('fr')===0?'fr':'en';
+set(l);
+b.hidden=false;
+b.addEventListener('click',function(){l=l==='fr'?'en':'fr';set(l);try{localStorage.setItem('lang',l)}catch(e){}});
+})();
+</script>
 <script>
 (function(){var i=document.querySelector('#photo img');if(!i)return;
 function miss(){document.getElementById('photo').classList.add('missing')}
